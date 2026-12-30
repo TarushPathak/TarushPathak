@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Tarush Adesh Pathak 👋
 
-<!--
-**TarushPathak/TarushPathak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Computer Science and Engineering undergraduate interested in cybersecurity, building tools, and understanding how systems work under the hood. I enjoy playing CTFs and learning through authorized security testing.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building cybersecurity tools and projects
+- Practicing data structures and algorithms
+- Learning digital forensics
+
+## Collaboration
+
+I'm open to beginner-friendly open-source cybersecurity projects, CTFs, and authorized bug bounty work. I'm also working to strengthen my DSA skills and welcome learning resources and guidance.
+
+## Ask me about
+
+CTFs, bug bounty learning, and cybersecurity projects.
+
+## Tech
+
+`C` · `Java` · `Python` · `Bash`
+
+## Selected projects
+
+- [Ducktective](https://github.com/TarushPathak/Ducktective) — OSINT social-profile lookup tool
+- [WordBolt](https://github.com/TarushPathak/WordBolt) — password-pattern research and wordlist-generation project
+- [AI Investigation Desk](https://github.com/TarushPathak/ai-investigation-desk) — local AI assistant for fictional cybercrime case files
+
+## Beyond the terminal
+
+I enjoy watching movies and turning simple cybersecurity ideas into working projects.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/tarush-pathak-0a9577380/)
+- [Email](mailto:tarushpathak007@gmail.com)
