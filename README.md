@@ -14,22 +14,16 @@ I'm open to beginner-friendly open-source cybersecurity projects, CTFs, and auth
 
 ## Ask me about
 
-CTFs, bug bounty learning, and cybersecurity projects.
+CTFs, bug bounty hunting, and cybersecurity projects.
 
 ## Tech
 
 `C` · `Java` · `Python` · `Bash`
 
-## Selected projects
-
-- [Ducktective](https://github.com/TarushPathak/Ducktective) — OSINT social-profile lookup tool
-- [WordBolt](https://github.com/TarushPathak/WordBolt) — password-pattern research and wordlist-generation project
-- [AI Investigation Desk](https://github.com/TarushPathak/ai-investigation-desk) — local AI assistant for fictional cybercrime case files
-
 ## Beyond the terminal
 
-I enjoy watching movies and turning simple cybersecurity ideas into working projects.
-
+I enjoy turning simple cybersecurity ideas into working projects.
+I also enjoy watching movies.
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/tarush-pathak-0a9577380/)
